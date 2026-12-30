@@ -24,6 +24,32 @@ Java, Android Studio, Android XML
 
 - Self/practice project - first UI project in this collection.
 
+## Project Details
+
+| Field | Details |
+|---|---|
+| Project type | Side Project - Self Learning (UI practice) |
+| Platform | Android |
+| Language | Java (1 files) |
+| Package | `com.example.shreyash` |
+| Min SDK / Target SDK / Compile SDK | 24 / 36 / — |
+| Permissions | None |
+
+## Key Screens / Activities
+
+- MainActivity - Login Form (email, password, gender, remember-me)
+
+## Highlights
+
+- UI-only practice project (no backend): save/unsave feedback, progress bar, success toast
+
+## Screenshots & Activity Pages
+
+![Activity page 1](docs/screenshots/screen-1.png)
+
+Activity-page screenshot(s) from running the app on an emulator.
+
+
 ## Author
 **Shreyash Patil** - Android Developer (Java / Kotlin), B.E. Information Technology student.
 GitHub: [@Shreyash348](https://github.com/Shreyash348) - Email: patilshreyash0701@gmail.com
